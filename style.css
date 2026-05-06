@@ -1,0 +1,124 @@
+body{
+    margin: 0%;
+    text-align: center;
+   
+}
+.top{
+    background-image:url("https://assets.website-files.com/600c95716b19a026383b133e/600e2a1ef8339777de7753cd_1111.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+h1{
+    color: aliceblue;
+    line-height: 1.5rem;
+    font-size: 3.5rem;
+    font-family: 'Caprasimo', cursive;
+    font-family: 'Righteous', cursive;
+}
+h2{
+color: white;
+line-height: 1.5rem;
+font-size: 3rem;
+font-family: 'Righteous', cursive;
+
+}
+h3,h6{
+    color: white;
+line-height: 1.5rem;
+font-size: 3.5rem;
+font-family: 'Caprasimo', cursive;
+    font-family: 'Righteous', cursive;
+}
+p{
+    color: grey;
+    font-family: 'Caprasimo', cursive;
+    font-family: 'Righteous', cursive;
+    padding-top: 10px;
+}
+
+#container{
+    padding: 0%;
+}
+.inside{
+    text-align: left;
+    padding-bottom: 0;
+}
+pre{
+    color: white;
+    line-height: 0.9rem;
+}
+#navcss{
+    padding-bottom: 80px;
+}
+.row{
+    text-align: center;
+
+
+}
+.middle-row{
+    padding-top: 60px;
+}
+.e-img{
+    width:37%;
+}
+.x{
+    padding-left: 40px;
+}
+#etherium{
+    padding-left: 0;
+    padding-right: 120px;
+}
+
+#middle{
+   
+    text-align: center;
+    background-image: linear-gradient(rgb(11,20,38) ,rgb(1,8,22));
+
+}
+.fa-5x{
+    padding-bottom: 18px;
+    color:greenyellow;
+}
+.fa-5x:hover{
+    color: #ec4596;
+}
+.nft-buttton{
+    margin-top: 10px;
+    padding-top: 10px;
+}
+#nfts-section{
+    padding-top: 220px;
+    padding-bottom: 40px;
+    text-align: center;
+    padding-left: 100px;
+}
+
+#brands{
+    text-align: center;
+    font-size: larger ;
+    padding-top: 180px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.brand-img{
+    border-radius: 100%;
+    width: 91%;
+}
+.col-2{
+    padding-left:25px;
+    padding-right:25px ;
+}
+.brand-tag{
+padding-bottom: 50px;
+}
+.last{
+    padding-top: 90px;
+    padding-bottom: 100px;
+}
+.fa-2x{
+    padding-right: 15px;
+    padding-left: 15px;
+    color: antiquewhite;
+    padding-bottom: 20px;
+}
